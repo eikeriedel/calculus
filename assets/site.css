@@ -7,3 +7,8 @@
 /* Native WordPress menu remains editable in the Site Editor. */
 .wp-brand .brand-name{margin:0;font-size:2rem}.wp-brand .brand-name a{text-decoration:none}.wp-brand .brand-sub{margin:6px 0 0;font-size:10px}.wp-nav{font-size:.9rem;font-weight:600}.wp-nav .wp-block-navigation__container{gap:25px}.wp-nav .nav-cta>a{padding:12px 18px;background:var(--accent);color:white;border-radius:5px}.module-row{padding:12px 15px;border-bottom:1px solid var(--line);font-size:.92rem;margin-bottom:0}.module-row:nth-child(even){background:var(--tint)}
 @media(max-width:900px){.wp-nav .wp-block-navigation__responsive-container:not(.is-menu-open){display:none!important}.wp-nav .wp-block-navigation__responsive-container-open{display:flex!important}.wp-nav .wp-block-navigation__responsive-container.is-menu-open{padding:25px;background:var(--paper)}.wp-nav .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__container{gap:25px;align-items:start}}
+
+.learning-photo{width:100%;height:auto;border-radius:var(--radius)}
+.service-card .learning-photo{margin-bottom:20px}
+.learning-scene{margin:0 0 1.6rem}
+.learning-scene figcaption,.services .photo-credit{font-size:.8rem;color:var(--muted);margin:8px 0 0;text-align:right}
