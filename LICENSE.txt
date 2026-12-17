@@ -1,0 +1,10 @@
+SPDX-License-Identifier: GPL-2.0-or-later
+
+The original code written for this Calculus project is licensed under the
+GNU General Public License, version 2 or (at your option) any later version.
+License text: https://www.gnu.org/licenses/old-licenses/gpl-2.0.txt
+
+This code license does not grant rights to the existing Calculus website's
+editorial content, names, contact information or third-party material.
+Those items are included only for the website owner's requested redesign.
+The generated demonstration photograph is documented in docs/BILDNACHWEIS.md.
